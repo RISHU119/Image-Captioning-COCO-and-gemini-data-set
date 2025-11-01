@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Image Captioner",
+  "description": "An intelligent web application that uses Google's Gemini API to automatically generate descriptive, natural language captions for any uploaded image. It provides multiple caption suggestions to offer varied perspectives.",
+  "requestFramePermissions": []
+}
